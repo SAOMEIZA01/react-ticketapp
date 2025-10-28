@@ -1,0 +1,20 @@
+:root {
+  --max-width: 1440px;
+  --primary: #2563eb;
+  --primary-contrast: #fff;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --open: #16a34a;
+  --in-progress: #f59e0b;
+  --closed: #6b7280;
+  --radius: 12px;
+  --shadow: 0 6px 20px rgba(2,6,23,0.08);
+  --container-padding: 1rem;
+}
+.container {
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
